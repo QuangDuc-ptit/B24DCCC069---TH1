@@ -18,6 +18,7 @@
 
 	///////////////////////////////////
 	// DEFAULT MENU
+	// MENU CHINH
 	{
 		path: '/dashboard',
 		name: 'Dashboard',
@@ -25,16 +26,50 @@
 		icon: 'HomeOutlined',
 	},
 	{
-		path: '/gioi-thieu',
-		name: 'About',
-		component: './TienIch/GioiThieu',
-		hideInMenu: true,
-	},
-	{
 		path: '/random-user',
 		name: 'RandomUser',
 		component: './RandomUser',
 		icon: 'ArrowsAltOutlined',
+	},
+	{
+		path: '/bai-1',
+		name: 'Bài 1',
+		icon: 'ArrowsAltOutlined',
+		routes: [
+			{
+				path: '/bai-1/TroChoiDoanSo',
+				name: 'Trò chơi đoán số',
+				component: './Bai1/TroChoiDoanSo',
+			},
+			{
+				path: '/bai-1/HuongDan1',
+				name: 'Hướng dẫn',
+				component: './Bai1/HuongDan1',
+			},
+		],
+	},
+	{
+		path: '/bai-2',
+		name: 'Bài 2',
+		icon: 'ArrowsAltOutlined',
+		routes: [
+			{
+				path: '/bai-2/TodoList',
+				name: 'TodoList',
+				component: './Bai2/TodoList',
+			},
+			{
+				path: '/bai-2/HuongDan2',
+				name: 'Hướng dẫn',
+				component: './Bai2/HuongDan2',
+			},
+		],
+	},
+	{
+		path: '/gioi-thieu',
+		name: 'About',
+		component: './TienIch/GioiThieu',
+		hideInMenu: true,
 	},
 
 	// DANH MUC HE THONG
